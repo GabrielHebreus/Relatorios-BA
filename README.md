@@ -23,9 +23,8 @@ Dashboard interativo para visualização de relatórios de desempenho e eficiên
 - Controle Diário de Pedidos
 - Gestão de Validade
 - Produtividade - BA (Bahia)
-- Produtividade - SE (Sergipe)
 - OTIF - BA (On Time In Full - Bahia)
-- OTIF - SE (On Time In Full - Sergipe)
+
 
 ## 🛠️ Tecnologias Utilizadas
 
@@ -44,26 +43,9 @@ Dashboard interativo para visualização de relatórios de desempenho e eficiên
 
 ## 🌐 Deploy no GitHub Pages
 
-1. Faça o upload dos arquivos para seu repositório GitHub
-2. Vá em Settings > Pages
-3. Selecione a branch principal (main/master)
-4. Selecione a pasta raiz (/)
-5. Salve e aguarde alguns minutos para o deploy
 
 ## 🎨 Personalização
 
-Para alterar as cores do tema, edite as variáveis CSS no arquivo `style.css`:
-
-```css
-:root {
-    --primary: #00ff00;
-    /* Adicione outras variáveis conforme necessário */
-}
-
-[data-theme="light"] {
-    --primary: #007bff;
-    /* Adicione outras variáveis conforme necessário */
-}   
 
 Desenvolvido por G. Hebreus# Relatorios-BA
 # Relatorios-BA

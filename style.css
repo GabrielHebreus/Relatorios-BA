@@ -3,20 +3,20 @@
 
 /* Variáveis CSS - Tema Light (padrão) */
 :root {
-  --primary: #2563eb;
-  --primary-dark: #1d4ed8;
-  --primary-light: #3b82f6;
-  --secondary: #64748b;
-  --accent: #06b6d4;
+  --primary: #10b981;           /* Verde esmeralda vibrante */
+  --primary-dark: #059669;      /* Verde esmeralda escuro */
+  --primary-light: #34d399;     /* Verde esmeralda claro */
+  --secondary: #4b5563;         /* Cinza azulado */
+  --accent: #0d9488;           /* Verde água escuro */
   
-  --bg-color: #f8fafc;
+  --bg-color: #f9fafb;         /* Fundo branco neutro */
   --card-bg: #ffffff;
-  --border-color: #e2e8f0;
-  --hover-bg: #f1f5f9;
+  --border-color: #e5e7eb;     /* Borda cinza claro */
+  --hover-bg: #ecfdf5;         /* Verde hover muito sutil */
   
-  --text-primary: #1e293b;
-  --text-secondary: #64748b;
-  --text-muted: #94a3b8;
+  --text-primary: #1f2937;     /* Preto azulado */
+  --text-secondary: #4b5563;   /* Cinza médio */
+  --text-muted: #6b7280;       /* Cinza suave */
   
   --gradient: linear-gradient(135deg, var(--primary), var(--accent));
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
@@ -34,20 +34,20 @@
 
 /* Tema Dark */
 [data-theme="dark"] {
-  --primary: #3b82f6;
-  --primary-dark: #2563eb;
-  --primary-light: #60a5fa;
-  --secondary: #94a3b8;
-  --accent: #22d3ee;
+  --primary: #10b981;           /* Verde esmeralda */
+  --primary-dark: #059669;
+  --primary-light: #34d399;
+  --secondary: #9ca3af;         /* Cinza claro */
+  --accent: #14b8a6;           /* Verde água */
   
-  --bg-color: #0f172a;
-  --card-bg: #1e293b;
-  --border-color: #334155;
-  --hover-bg: #2d3748;
+  --bg-color: #111827;         /* Fundo azul escuro */
+  --card-bg: #1f2937;          /* Card azul acinzentado */
+  --border-color: #374151;     /* Borda cinza escuro */
+  --hover-bg: #064e3b;         /* Verde hover escuro */
   
-  --text-primary: #f1f5f9;
-  --text-secondary: #cbd5e1;
-  --text-muted: #94a3b8;
+  --text-primary: #f9fafb;     /* Branco suave */
+  --text-secondary: #d1d5db;   /* Cinza muito claro */
+  --text-muted: #9ca3af;       /* Cinza médio */
   
   --gradient: linear-gradient(135deg, var(--primary), var(--accent));
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);

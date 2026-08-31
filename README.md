@@ -35,17 +35,15 @@ Dashboard interativo para visualização de relatórios de desempenho e eficiên
 - API Canvas para efeito de partículas
 
 ## 📁 Estrutura do Projeto
+
 ├── index.html # Arquivo principal HTML
+
 ├── style.css # Estilos CSS
+
 ├── script.js # Lógica JavaScript
+
 └── README.md # Documentação do projeto
 
+##
 
-## 🌐 Deploy no GitHub Pages
-
-
-## 🎨 Personalização
-
-
-Desenvolvido por G. Hebreus# Relatorios-BA
-# Relatorios-BA
+Desenvolvido por G. Hebreus
